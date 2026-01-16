@@ -25,7 +25,7 @@ export default function Home() {
         </div>
       </nav>
 
-      {/* HERO */}
+      {/* HERO a*/}
       <section className="mt-24 grid grid-cols-1 gap-16 lg:grid-cols-2">
         {/* LEFT */}
         <div>
